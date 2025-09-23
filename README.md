@@ -1,5 +1,7 @@
 <h1 align="center"> Desafio Amigo Secreto </h1>
-<img src= "img/presente.jpg" alt="Imagem representativa de presente">
+    <p align="center">
+  <img src="img/presente.jpg" alt="Imagem representativa de presente" width="150" height="150">
+</p>
 <h2 align="left"> Descrição </h2>
 <body align = "left"> Neste desafio, foi desenvolvida uma aplicação que permita aos usuários inserir nomes de amigos em uma lista para, em seguida, realizar um sorteio aleatório e 
 determinar quem é o "amigo secreto".
