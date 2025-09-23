@@ -14,5 +14,10 @@ Os nomes inseridos serão exibidos em uma lista visível na página, e ao finali
 <p align="left" > Visualizar a lista: Os nomes inseridos aparecerão em uma lista abaixo do campo de entrada. </p>
 <p align="left" > Sorteio aleatório: Ao clicar no botão "Sortear Amigo", um nome da lista será selecionado aleatoriamente e exibido na página. </p>
 
+<h4 align="left"> Como usar: </h4>
+<p align="left" > Baixe o arquivo .zip do código. </p>
+
+
+
 
 
